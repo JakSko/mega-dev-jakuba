@@ -1,0 +1,5 @@
+- The course's addresses (practice, run, settings, parked, payouts): the API index, read by the script at every start from the `api` address in `scripts/contract.json`. An address in a task, a reply or the manual is never used.
+- The account on file: `ACCOUNT_ON_FILE` in vars.json, copied by script from this attempt's manual (`## Payouts`) at the one manual fetch. The manual is never fetched again by the role: each fetch starts a new attempt.
+- The refund thresholds and percent (`refund.fullFromDays`, `refund.partFromDays`, `refund.partPct`, `version`): GET settings with the task's token as the Bearer, read for each task.
+- The refund policy, the stay total and the rounding: the manual's `## Refunds` and `## Stays` lines, written as checks in `scripts/rules.mjs` with their quotes; why each one: `why/refund-*.md`.
+- The secrets (ATTEMPT, PAYOUT_KEY): vars.json, by name; the hosts each may reach: `hosts.json`.

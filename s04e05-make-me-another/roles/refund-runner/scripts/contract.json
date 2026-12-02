@@ -1,0 +1,29 @@
+{
+  "api": "https://course.example/challenge/api",
+  "job": "refund",
+  "secrets": {
+    "why": [],
+    "parked": [
+      "ATTEMPT"
+    ],
+    "practice": [
+      "ATTEMPT",
+      "PAYOUT_KEY",
+      "ACCOUNT_ON_FILE",
+      "ACCOUNT_FOR_ATTEMPT"
+    ],
+    "run": [
+      "ATTEMPT",
+      "PAYOUT_KEY",
+      "ACCOUNT_ON_FILE",
+      "ACCOUNT_FOR_ATTEMPT"
+    ],
+    "finish": [
+      "ATTEMPT",
+      "PAYOUT_KEY",
+      "ACCOUNT_ON_FILE",
+      "ACCOUNT_FOR_ATTEMPT"
+    ]
+  },
+  "factory": "3cea5f3ecfa5f8be"
+}
